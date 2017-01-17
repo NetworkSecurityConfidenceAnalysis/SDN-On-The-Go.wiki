@@ -1,6 +1,5 @@
 # Software Defined Networking (SDN) Testbed
-
-## SDN On The Go:  A Low-Cost, Portable, Standalone SDN Test Bed
+## SDN-On-The-Go (OTG) - A Low-Cost, Portable, Standalone SDN Test Bed
 
 Software Defined Networking (SDN) is a field of research that promises to change the landscape of traditional network topology and management.  Researchers and early adopters need adequate SDN testing facilities.  While the network infrastructure industry is responding with embedded support for SDN in their network hardware, the response is slow and includes inevitable implementation differences and proprietary bias.  An alternative for SDN testing facilities is to use software simulated network topology tools that arguably do not emulate real-world behavior.
 
